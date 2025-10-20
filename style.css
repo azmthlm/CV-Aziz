@@ -1,0 +1,120 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  color: rgb(2, 48, 66);
+  background-color: whitesmoke;
+}
+
+nav {
+  background-color: rgb(2, 48, 66);
+  width: 100%;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5px;
+  display: flex;
+  
+}
+
+header {
+  text-align: center;
+  background-color: rgb(2, 48, 66);
+  color: rgb(250, 245, 245);
+  padding: 30px;
+}
+
+.container div p {
+  text-align: left;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.tombol-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+}
+
+button {
+    flex-direction: row;
+    width: 220px;
+    height: 55px;
+    font-weight: bold;
+    font-size: 20px;
+    color: whitesmoke;
+    border: 1px solid rgb(2, 48, 66);
+    background-color: rgb(2, 48, 66);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.tombol-container button:hover {
+    background-color: rgb(2, 48, 66);
+    transform: scale(1.05);
+}
+
+.right {
+  background-color: rgb();
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgb(1, 4, 5);
+  height: 700px;
+  width: 500px;
+}
+.left {
+  flex: 0 0 250px;
+  text-align: center;
+  background-color: rgb();
+  border: 1px solid var(--border);
+  padding: 1.2rem;
+  border-radius: 10px;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgb(1, 4, 5);
+}
+
+.kotak {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  padding: 1.2rem;
+  box-shadow: 20px;
+  background-color: rgb();
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgb(1, 4, 5);
+
+}
+
+ul {
+  margin-top: 10px;
+  bottom: 20px;
+}
+.vt {
+  position: relative;
+  bottom: 10px;
+  top: 20px;
+}
+
+.kaki {
+  text-align: center;
+  height: 20px;
+}
+
+@media (max-width: 650px) {
+  .container {
+    flex-direction: column;
+    padding: 1rem;
+  }
+}
